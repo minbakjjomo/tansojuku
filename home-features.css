@@ -1,0 +1,86 @@
+.campuses {
+  --gap: clamp(52px, 5.4vw, 96px);
+  --mark: clamp(52px, 4.4vw, 68px);
+  position: relative;
+  max-width: 1720px;
+  margin: clamp(40px, 4.4vw, 76px) auto 0;
+  scroll-margin-top: 50vh;
+}
+.campus-window {
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.campus-track {display:flex; width:max-content; min-width:100%}
+.campus-track + .campus-track {margin-top:clamp(44px, 3.4vw, 56px)}
+.campus-group {
+  display:flex;
+  flex:1 0 auto;
+  align-items:center;
+  justify-content:space-around;
+  gap:var(--gap);
+  padding-inline:calc(var(--gap) / 2);
+}
+.campus-group img {
+  height:var(--mark);
+  width:auto;
+  max-width:calc(var(--mark) * 2.45);
+  object-fit:contain;
+  flex:none;
+}
+.campus-group img[src*="osakagakuin"] {max-width:calc(var(--mark) * 4.2)}
+.campus-group img[src*="kyotoarts"] {max-width:calc(var(--mark) * 3.4)}
+.campuses.is-ready .campus-window {
+  overflow:clip;
+  mask-image:linear-gradient(to right, transparent, black 9%, black 91%, transparent);
+}
+.campuses.is-ready .campus-track {
+  min-width:200%;
+  animation:campus-flow 88s linear -83s infinite;
+}
+.campuses.is-ready .campus-track + .campus-track {animation-direction:reverse; animation-delay:-3s}
+@keyframes campus-flow {to {transform:translateX(-50%)}}
+.campuses.is-paused .campus-track {animation-play-state:paused}
+.campus-toggle:not([hidden]) {
+  position:absolute;
+  right:clamp(12px, 2.4vw, 40px);
+  top:50%;
+  transform:translateY(-50%);
+  display:grid;
+  place-items:center;
+  width:38px;
+  height:38px;
+  padding:0;
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:50%;
+  color:var(--muted);
+  cursor:pointer;
+}
+.campus-toggle:hover {background:var(--tint);color:var(--ink)}
+.campus-toggle:focus-visible, #teachers .profile-media-card:focus-visible {outline:3px solid var(--accent);outline-offset:4px}
+.campuses:not(.is-paused) .play, .campuses.is-paused .pause {display:none}
+.campuses + .intro {padding-top:clamp(76px, 7vw, 116px)}
+#teachers .profile-media-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:24px;
+  margin-top:24px;
+  scroll-margin-top:110px;
+}
+#teachers .profile-media-card {display:flex; flex-direction:column; overflow:hidden; background:var(--light); border-radius:24px; text-decoration:none}
+#teachers .profile-media-image {aspect-ratio:16 / 9; overflow:hidden}
+#teachers .profile-media-image img {width:100%;height:100%;object-fit:contain}
+#teachers .profile-media-copy {display:flex;flex-direction:column;align-items:flex-start;flex:1;padding:26px}
+#teachers .profile-media-copy .eyebrow {margin:0 0 10px;color:var(--muted);font-size:13px}
+#teachers .profile-media-copy h3 {margin:0 0 24px;font-size:23px;line-height:1.5;letter-spacing:-.6px}
+#teachers .profile-media-copy .text-link {font-size:14px;margin-top:auto}
+#teachers .profile-media-card:hover .text-link {text-decoration:underline;text-underline-offset:4px}
+@media (max-width:760px) {
+  .campuses {--gap:36px;--mark:40px}
+  .campus-track + .campus-track {margin-top:36px}
+  .campus-toggle:not([hidden]) {width:32px;height:32px;right:10px}
+  .campuses + .intro {padding-top:64px}
+  #teachers .profile-media-grid {grid-template-columns:1fr;gap:16px;margin-top:16px}
+  #teachers .profile-media-copy {padding:22px}
+  #teachers .profile-media-copy h3 {font-size:21px;margin-bottom:16px}
+}

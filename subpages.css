@@ -70,3 +70,68 @@
 .page-about .profile-media-copy h4{margin:0 0 24px;font-size:23px;line-height:1.5;letter-spacing:-.6px}
 .page-about .profile-media-copy .text-link{font-size:14px}
 @media(max-width:760px){.page-about .profile-career-grid,.page-about .profile-media-grid{grid-template-columns:1fr;gap:16px}.page-about .profile-career-panel{padding:26px}.page-about .profile-career-panel .profile-careers{font-size:14px}.page-about .profile-career-panel h3,.page-about .profile-media-copy h4{font-size:21px}.page-about .profile-media-copy{padding:24px}}
+
+/* Course sections and preparation cards */
+.page-sub .program-page .program-block > .section-heading,
+.page-sub .program-page .program-block > .section-heading h2,
+.page-sub .program-fit-card,
+.page-sub .program-timeline li {
+  text-align: center;
+}
+.page-sub .program-fit-card .program-icon { margin-inline: auto; color: #245340; }
+.page-sub .program-fit-card h3,
+.page-sub .program-timeline h3,
+.page-sub .application-checks strong { text-wrap: balance; }
+.page-sub .program-fit-card p,
+.page-sub .program-timeline p,
+.page-sub .application-checks p,
+.page-about .difference-grid p { text-wrap: pretty; word-break: keep-all; overflow-wrap: anywhere; }
+.page-sub .program-page .program-block > .program-example {
+  display: block;
+  width: fit-content;
+  margin: -24px auto 32px;
+}
+.page-sub .program-page .program-timeline + .program-note {
+  margin: 24px auto 0;
+  text-wrap: balance;
+}
+.page-sub .lesson-symbol {
+  display: block;
+  width: 52px;
+  height: 52px;
+  color: #245340;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.15;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.page-sub .lesson-symbol .detail { fill: #93deb6; }
+.page-sub .program-timeline .lesson-symbol { margin: 0 auto 16px; }
+.page-sub .program-timeline .timeline-month {
+  background: #dff4e9;
+  color: #205c43;
+  border-radius: 24px;
+  padding: 4px 12px;
+  margin: 0 0 10px;
+  font-size: 13px;
+}
+.page-sub .program-timeline h3 { margin: 0 0 12px; }
+.page-sub .application-checks .lesson-symbol { width: 42px; height: 42px; margin-bottom: 18px; }
+.page-sub .application-checks strong { display: block; }
+.page-sub :is(#teaching-method, #application-checks, #monthly-plan, #learning-goals) { scroll-margin-top: 96px; }
+@media (max-width: 960px) {
+  .page-sub .application-checks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 760px) {
+  .page-sub .program-page .program-block > .program-example { margin: -14px auto 24px; }
+  .page-sub .lesson-symbol { width: 46px; height: 46px; }
+  .page-sub .application-checks .lesson-symbol { width: 36px; height: 36px; margin-bottom: 14px; }
+  .page-sub .application-checks article { padding: 20px 16px; }
+  .page-sub .program-timeline .lesson-symbol { margin-bottom: 12px; }
+  .page-sub .program-timeline .timeline-month { font-size: 12px; }
+  .page-sub .program-page .program-timeline + .program-note { margin-top: 18px; }
+}
+@media (max-width: 355px) {
+  .page-sub .application-checks { grid-template-columns: 1fr; }
+}
