@@ -12,7 +12,7 @@
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link as="style" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'" rel="preload"/>
 <link rel="stylesheet" href="navigation.css"/>
-<link rel="stylesheet" href="budget.css?v=2">
+<link rel="stylesheet" href="budget.css?v=3">
 <script defer src="site.js?v=15"></script><script defer src="navigation.js"></script><script>
 window.addEventListener('load', () => {
   window.dataLayer = window.dataLayer || [];
@@ -37,9 +37,15 @@ window.addEventListener('load', () => {
 <div class="nav-actions"><a class="button nav-cta" href="contact.html">상담 신청</a><details class="mobile-menu"><summary aria-label="메뉴 열기"><span></span><span></span></summary><nav aria-label="모바일 메뉴"><a href="about.html">탄소쥬크 소개</a><a href="programs.html">프로그램</a><a href="results.html">합격 실적</a><a aria-current="page" href="admissions-info.html">입시 정보</a></nav></details></div>
 </div>
 </header><main id="main" class="budget">
-<nav class="breadcrumbs" aria-label="현재 위치"><a href="index.html">홈</a> › <a href="admissions-info.html">입시 정보</a> › <span aria-current="page">비용·기간</span></nav>
+<nav class="breadcrumbs" aria-label="현재 위치">
+<a href="index.html">홈</a><span aria-hidden="true">›</span><a href="admissions-info.html">입시 정보</a><span aria-hidden="true">›</span><span aria-current="page">비용·기간</span>
+</nav>
+<section class="page-intro">
+<h1>일본 유학 <span>비용과 준비 기간</span></h1>
+<p class="section-lead"><a href="#calculator">비용 계산기</a> · <a href="#saving">생활비 절약</a> · <a href="#fees">대학별 비용</a><span class="topic-divider"> · </span><a href="#timeline">수준별 준비 기간</a> · <a href="#faq">자주 묻는 질문</a></p>
+</section>
+<nav class="page-tabs" aria-label="관련 페이지"><a href="admissions-info.html">입시 정보</a><a href="budget.html" aria-current="page">비용·기간</a><a href="interview-guide.html">면접 준비 가이드</a></nav>
 <div class="budget-wrap">
-<h1>일본 유학 비용과 준비 기간</h1>
 <p class="sub">국립대 4년 약 <b>746.5만 엔</b><span class="sep"> · </span><span class="prep">입시 준비 예시 <b>6~18개월</b></span></p>
 <p class="note">입학금·수업료와 전국 평균 생활비 48개월 기준 · 주 15시간 학습 가정</p>
 <form id="calculator" autocomplete="off" aria-label="졸업 예산과 준비 기간 계산">
@@ -73,14 +79,14 @@ window.addEventListener('load', () => {
 <p class="note" id="assume">주 15시간 학습 가정 · 준비비와 정착비 제외</p>
 </div><p id="invalid" hidden></p>
 </div></form>
-<section class="saving"><div><h2>월 생활비를 줄이면?</h2><p class="note">월세·식비 등에서 매달 아낄 금액 선택</p></div><div><label for="save">매월 <b id="monthly"></b> 절약</label><input id="save" type="range" min="0" max="50000" step="5000" value="10000"></div><div id="impact" aria-live="polite"></div></section>
+<section class="saving" id="saving"><div><h2>월 생활비를 줄이면?</h2><p class="note">월세·식비 등에서 매달 아낄 금액 선택</p></div><div><label for="save">매월 <b id="monthly"></b> 절약</label><input id="save" type="range" min="0" max="50000" step="5000" value="10000"></div><div id="impact" aria-live="polite"></div></section>
 <div class="compare">
-<section><h2><span id="chartTitle">대학 유형별 4년 비용</span></h2><p class="note">선택한 지역의 생활비와 설정 환율 적용</p>
+<section id="fees"><h2><span id="chartTitle">대학 유형별 4년 비용</span></h2><p class="note">선택한 지역의 생활비와 설정 환율 적용</p>
 <div class="key"><span>학비</span><span>생활비</span></div>
 <div id="bars"></div>
 <details><summary>학비와 계산 기준</summary><p>JASSO 가이드에 수록된 입학금 1회와 연간 수업료 등을 적용합니다. 국립은 입학금 28만 2천 엔에 연간 53만 5,800엔을 더해 4년간 242만 5,200엔입니다. 사립은 계열별 평균으로, 대학별 실제 납부액과 차이가 있습니다. 시설비와 실습비가 추가될 수 있습니다.</p><p>월 생활비에는 주거비와 공과금이 포함됩니다. 학비와 생활비를 합쳐 100엔당 원화로 환산하며, 재학 중 환율과 물가는 고정으로 가정합니다. 표시 금액은 반올림한 근삿값입니다. 6년제 선택 시 같은 수업 연한의 사립 의·치·약학만 비교합니다.</p><p>월 수업료와 교재비는 준비 기간에만 적용합니다. 시험·출원·여행비와 입주·정착비는 한 번만 더합니다. 장학금은 차감하지 않습니다.</p></details>
 </section>
-<section><h2>일본어 수준별 준비 기간</h2><p class="note">주 15시간 기준 · 탄소쥬크 학습 계획 예시</p>
+<section id="timeline"><h2>일본어 수준별 준비 기간</h2><p class="note">주 15시간 기준 · 탄소쥬크 학습 계획 예시</p>
 <div class="key stages"><span>기초·진단</span><span>시험 대비</span><span>출원·면접</span></div>
 <div id="plans"></div>
 <details><summary>단계별 기간과 준비 내용</summary>
@@ -89,7 +95,7 @@ window.addEventListener('load', () => {
 <p><b>N2 이상 · 1 + 3 + 2개월</b><br>지정 과목 기초가 있는 경우, 기출문제로 약점을 찾고 보완한 뒤 서류와 본고사를 준비합니다.</p>
 <p>합격에 필요한 최소 기간이나 통계가 아닙니다. 영어 성적, 대학별 인정 회차와 출원일에 따라 실제 일정이 달라집니다.</p></details>
 </section></div>
-<section class="reading"><h2>예산을 정할 때 자주 묻는 질문</h2>
+<section class="reading" id="faq"><h2>예산을 정할 때 자주 묻는 질문</h2>
 <details><summary>공학 석사까지 진학하면 얼마나 더 들까?</summary><p>학부 졸업 후 석사 2년을 더 공부하면 국립은 학비 약 135만 엔, 사립 공학은 약 215만 엔이 추가됩니다. 도쿄에서 월 13만 엔씩 24개월을 지내면 생활비만 312만 엔으로, 학비를 합친 추가 예산은 각각 약 447만 엔과 527만 엔입니다. 학부 계산기에는 포함되지 않습니다.</p></details>
 <details><summary>아르바이트 수입을 예산에 넣어도 될까?</summary><p>학기 중 8개월은 월 6만 엔, 방학 4개월은 월 10만 엔을 번다고 가정하면 연 88만 엔, 4년간 352만 엔입니다. 세금과 구직 기간을 고려하지 않은 계산 예시입니다. 실제 수입이 일정하지 않아 계산기에서는 차감하지 않습니다.</p></details>
 <details><summary>장학금을 받을 예정이라면?</summary><p>일본 정부 장학금, JASSO 장학금, 대학별 수업료 감면은 선발 조건과 지급 시기가 다릅니다. 선발 전에는 전액을 기준으로 예산을 잡고, 확정 후 첫 납부일보다 지급일이 늦은지 확인하세요. <a href="https://www.studyinjapan.go.jp/ko/planning/scholarships/" target="_blank" rel="noopener">공식 장학금 안내 ↗</a></p></details>
