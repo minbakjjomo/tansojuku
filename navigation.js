@@ -15,7 +15,7 @@
       ['합격 실적', 'results.html'], ['합격 후기', 'reviews.html'], ['합격생 인터뷰', 'interviews.html']
     ],
     'admissions-info.html': [
-      ['입시 정보', 'admissions-info.html'], ['비용·기간', 'budget.html'], ['면접 준비 가이드', 'interview-guide.html']
+      ['입시 정보', 'admissions-info.html'], ['비용·기간', 'budget.html'], ['EJU 시험 가이드', 'exams.html'], ['면접 준비 가이드', 'interview-guide.html']
     ]
   };
   const current = location.pathname.split('/').pop();
